@@ -1,0 +1,23 @@
+gitmembranes_1.png: NSD@1px=0.4210 NSD@2px=0.7040 NSD@3px=0.8633
+gitmembranes_2.png: NSD@1px=0.4555 NSD@2px=0.7534 NSD@3px=0.9144
+gitmembranes_3.png: NSD@1px=0.4611 NSD@2px=0.7542 NSD@3px=0.9015
+gitmembranes_4.png: NSD@1px=0.4416 NSD@2px=0.7299 NSD@3px=0.8880
+gitmembranes_5.png: NSD@1px=0.4666 NSD@2px=0.7613 NSD@3px=0.9128
+
+Summary (NSD@1px):
+Total comparisons: 5
+Empty-empty comparisons: 0
+Mean NSD: 0.4492, Std: 0.0164
+Min NSD: 0.4210, Max NSD: 0.4666
+
+Summary (NSD@2px):
+Total comparisons: 5
+Empty-empty comparisons: 0
+Mean NSD: 0.7405, Std: 0.0211
+Min NSD: 0.7040, Max NSD: 0.7613
+
+Summary (NSD@3px):
+Total comparisons: 5
+Empty-empty comparisons: 0
+Mean NSD: 0.8960, Std: 0.0189
+Min NSD: 0.8633, Max NSD: 0.9144

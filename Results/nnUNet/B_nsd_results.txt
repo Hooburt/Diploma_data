@@ -1,0 +1,531 @@
+bladders_001.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_002.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_003.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_004.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_005.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_006.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_007.png: NSD@1px=0.1982 NSD@2px=0.3788 NSD@3px=0.5720
+bladders_008.png: NSD@1px=0.2061 NSD@2px=0.3746 NSD@3px=0.5125
+bladders_009.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_010.png: NSD@1px=0.1284 NSD@2px=0.2431 NSD@3px=0.3569
+bladders_011.png: NSD@1px=0.1956 NSD@2px=0.3716 NSD@3px=0.5350
+bladders_012.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_013.png: NSD@1px=0.1942 NSD@2px=0.4068 NSD@3px=0.6323
+bladders_014.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_015.png: NSD@1px=0.2043 NSD@2px=0.3939 NSD@3px=0.6113
+bladders_016.png: NSD@1px=0.3227 NSD@2px=0.5758 NSD@3px=0.7606
+bladders_017.png: NSD@1px=0.2573 NSD@2px=0.4832 NSD@3px=0.6859
+bladders_018.png: NSD@1px=0.2167 NSD@2px=0.4045 NSD@3px=0.5766
+bladders_019.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_020.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_021.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_022.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_023.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_024.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_025.png: NSD@1px=0.2439 NSD@2px=0.4248 NSD@3px=0.5633
+bladders_026.png: NSD@1px=0.2503 NSD@2px=0.4784 NSD@3px=0.6957
+bladders_027.png: NSD@1px=0.1704 NSD@2px=0.3303 NSD@3px=0.5036
+bladders_028.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_029.png: NSD@1px=0.2320 NSD@2px=0.4122 NSD@3px=0.5524
+bladders_030.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_031.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_032.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_033.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_034.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_035.png: NSD@1px=0.2234 NSD@2px=0.4027 NSD@3px=0.5741
+bladders_036.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_037.png: NSD@1px=0.3186 NSD@2px=0.5761 NSD@3px=0.7801
+bladders_038.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_039.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_040.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_041.png: NSD@1px=0.2559 NSD@2px=0.5097 NSD@3px=0.7097
+bladders_042.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_043.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_044.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_045.png: NSD@1px=0.2347 NSD@2px=0.4299 NSD@3px=0.5910
+bladders_046.png: NSD@1px=0.2700 NSD@2px=0.4903 NSD@3px=0.7146
+bladders_047.png: NSD@1px=0.3439 NSD@2px=0.5947 NSD@3px=0.7709
+bladders_048.png: NSD@1px=0.2335 NSD@2px=0.4384 NSD@3px=0.6246
+bladders_049.png: NSD@1px=0.2066 NSD@2px=0.4109 NSD@3px=0.6278
+bladders_050.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_051.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_052.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_053.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_054.png: NSD@1px=0.2874 NSD@2px=0.5145 NSD@3px=0.7196
+bladders_055.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_056.png: NSD@1px=0.2198 NSD@2px=0.4003 NSD@3px=0.5534
+bladders_057.png: NSD@1px=0.2532 NSD@2px=0.4667 NSD@3px=0.6618
+bladders_058.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_059.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_060.png: NSD@1px=0.1098 NSD@2px=0.2055 NSD@3px=0.2725
+bladders_061.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_062.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_063.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_064.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_065.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_066.png: NSD@1px=0.0520 NSD@2px=0.1123 NSD@3px=0.2019
+bladders_067.png: NSD@1px=0.2055 NSD@2px=0.4032 NSD@3px=0.6104
+bladders_068.png: NSD@1px=0.2612 NSD@2px=0.4872 NSD@3px=0.6953
+bladders_069.png: NSD@1px=0.2020 NSD@2px=0.4329 NSD@3px=0.6963
+bladders_070.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_071.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_072.png: NSD@1px=0.1085 NSD@2px=0.2231 NSD@3px=0.3691
+bladders_073.png: NSD@1px=0.2175 NSD@2px=0.4068 NSD@3px=0.5853
+bladders_074.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_075.png: NSD@1px=0.2197 NSD@2px=0.4149 NSD@3px=0.5833
+bladders_076.png: NSD@1px=0.1647 NSD@2px=0.3125 NSD@3px=0.5017
+bladders_077.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_078.png: NSD@1px=0.2163 NSD@2px=0.4028 NSD@3px=0.5560
+bladders_079.png: NSD@1px=0.0012 NSD@2px=0.0681 NSD@3px=0.1302
+bladders_080.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_081.png: NSD@1px=0.0575 NSD@2px=0.1677 NSD@3px=0.3617
+bladders_082.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_083.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_084.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_085.png: NSD@1px=0.1812 NSD@2px=0.3407 NSD@3px=0.5105
+bladders_086.png: NSD@1px=0.1713 NSD@2px=0.3434 NSD@3px=0.5186
+bladders_087.png: NSD@1px=0.1929 NSD@2px=0.3661 NSD@3px=0.5341
+bladders_088.png: NSD@1px=0.2784 NSD@2px=0.5049 NSD@3px=0.6716
+bladders_089.png: NSD@1px=0.2254 NSD@2px=0.4122 NSD@3px=0.5831
+bladders_090.png: NSD@1px=0.1593 NSD@2px=0.3407 NSD@3px=0.5536
+bladders_091.png: NSD@1px=0.2173 NSD@2px=0.3928 NSD@3px=0.5766
+bladders_092.png: NSD@1px=0.1747 NSD@2px=0.3373 NSD@3px=0.5109
+bladders_093.png: NSD@1px=0.0183 NSD@2px=0.0343 NSD@3px=0.0543
+bladders_094.png: NSD@1px=0.2045 NSD@2px=0.3964 NSD@3px=0.5774
+bladders_095.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_096.png: NSD@1px=0.2973 NSD@2px=0.5277 NSD@3px=0.7001
+bladders_097.png: NSD@1px=0.2586 NSD@2px=0.4843 NSD@3px=0.6855
+bladders_098.png: NSD@1px=0.1726 NSD@2px=0.3542 NSD@3px=0.5514
+bladders_099.png: NSD@1px=0.2208 NSD@2px=0.4241 NSD@3px=0.6192
+bladders_100.png: NSD@1px=0.2410 NSD@2px=0.4820 NSD@3px=0.7050
+bladders_101.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_102.png: NSD@1px=0.2868 NSD@2px=0.5062 NSD@3px=0.6427
+bladders_103.png: NSD@1px=0.0908 NSD@2px=0.1786 NSD@3px=0.2624
+bladders_104.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_105.png: NSD@1px=0.1435 NSD@2px=0.2783 NSD@3px=0.4375
+bladders_106.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_107.png: NSD@1px=0.1393 NSD@2px=0.2751 NSD@3px=0.4270
+bladders_108.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_109.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_110.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_111.png: NSD@1px=0.1789 NSD@2px=0.3535 NSD@3px=0.4803
+bladders_112.png: NSD@1px=0.1995 NSD@2px=0.3659 NSD@3px=0.5225
+bladders_113.png: NSD@1px=0.1885 NSD@2px=0.3596 NSD@3px=0.5221
+bladders_114.png: NSD@1px=0.1405 NSD@2px=0.3006 NSD@3px=0.4685
+bladders_115.png: NSD@1px=0.2929 NSD@2px=0.5451 NSD@3px=0.7528
+bladders_116.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_117.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_118.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_119.png: NSD@1px=0.3172 NSD@2px=0.5775 NSD@3px=0.7539
+bladders_120.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_121.png: NSD@1px=0.0000 NSD@2px=0.0064 NSD@3px=0.0257
+bladders_122.png: NSD@1px=0.1702 NSD@2px=0.3111 NSD@3px=0.4412
+bladders_123.png: NSD@1px=0.2178 NSD@2px=0.4013 NSD@3px=0.5564
+bladders_124.png: NSD@1px=0.0896 NSD@2px=0.1814 NSD@3px=0.2669
+bladders_125.png: NSD@1px=0.2020 NSD@2px=0.3554 NSD@3px=0.4958
+bladders_126.png: NSD@1px=0.2107 NSD@2px=0.3844 NSD@3px=0.5107
+bladders_127.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_128.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_129.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_130.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_131.png: NSD@1px=0.3127 NSD@2px=0.5712 NSD@3px=0.7590
+bladders_132.png: NSD@1px=0.1788 NSD@2px=0.3587 NSD@3px=0.5590
+bladders_133.png: NSD@1px=0.2577 NSD@2px=0.4815 NSD@3px=0.6627
+bladders_134.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_135.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_136.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_137.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_138.png: NSD@1px=0.4088 NSD@2px=0.6720 NSD@3px=0.8198
+bladders_139.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_140.png: NSD@1px=0.0978 NSD@2px=0.1951 NSD@3px=0.3020
+bladders_141.png: NSD@1px=0.1068 NSD@2px=0.1980 NSD@3px=0.2964
+bladders_142.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_143.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_144.png: NSD@1px=0.2363 NSD@2px=0.4554 NSD@3px=0.6406
+bladders_145.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_146.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_147.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_148.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_149.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_150.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_151.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_152.png: NSD@1px=0.1848 NSD@2px=0.3599 NSD@3px=0.5296
+bladders_153.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_154.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_155.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_156.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_157.png: NSD@1px=0.3423 NSD@2px=0.5986 NSD@3px=0.7658
+bladders_158.png: NSD@1px=0.1118 NSD@2px=0.2173 NSD@3px=0.3297
+bladders_159.png: NSD@1px=0.1195 NSD@2px=0.2218 NSD@3px=0.3340
+bladders_160.png: NSD@1px=0.1910 NSD@2px=0.3339 NSD@3px=0.4385
+bladders_161.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_162.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_163.png: NSD@1px=0.1445 NSD@2px=0.2705 NSD@3px=0.4080
+bladders_164.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_165.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_166.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_167.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_168.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_169.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_170.png: NSD@1px=0.1364 NSD@2px=0.3036 NSD@3px=0.5845
+bladders_171.png: NSD@1px=0.2798 NSD@2px=0.5094 NSD@3px=0.6993
+bladders_172.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_173.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_174.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_175.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_176.png: NSD@1px=0.2675 NSD@2px=0.5169 NSD@3px=0.7398
+bladders_177.png: NSD@1px=0.1007 NSD@2px=0.2009 NSD@3px=0.3034
+bladders_178.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_179.png: NSD@1px=0.2254 NSD@2px=0.4273 NSD@3px=0.6002
+bladders_180.png: NSD@1px=0.2129 NSD@2px=0.4069 NSD@3px=0.6181
+bladders_181.png: NSD@1px=0.2273 NSD@2px=0.4003 NSD@3px=0.5616
+bladders_182.png: NSD@1px=0.2104 NSD@2px=0.3944 NSD@3px=0.5864
+bladders_183.png: NSD@1px=0.2015 NSD@2px=0.3812 NSD@3px=0.5343
+bladders_184.png: NSD@1px=0.0504 NSD@2px=0.1642 NSD@3px=0.3767
+bladders_185.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_186.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_187.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_188.png: NSD@1px=0.2388 NSD@2px=0.4324 NSD@3px=0.6052
+bladders_189.png: NSD@1px=0.2439 NSD@2px=0.4676 NSD@3px=0.6583
+bladders_190.png: NSD@1px=0.2215 NSD@2px=0.4245 NSD@3px=0.6149
+bladders_191.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_192.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_193.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_194.png: NSD@1px=0.1763 NSD@2px=0.3866 NSD@3px=0.6366
+bladders_195.png: NSD@1px=0.1474 NSD@2px=0.2869 NSD@3px=0.4393
+bladders_196.png: NSD@1px=0.1405 NSD@2px=0.2905 NSD@3px=0.4892
+bladders_197.png: NSD@1px=0.0643 NSD@2px=0.1458 NSD@3px=0.3073
+bladders_198.png: NSD@1px=0.1337 NSD@2px=0.2774 NSD@3px=0.4531
+bladders_199.png: NSD@1px=0.1915 NSD@2px=0.3780 NSD@3px=0.5696
+bladders_200.png: NSD@1px=0.1747 NSD@2px=0.3404 NSD@3px=0.5098
+bladders_201.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_202.png: NSD@1px=0.3075 NSD@2px=0.5649 NSD@3px=0.7683
+bladders_203.png: NSD@1px=0.1973 NSD@2px=0.3685 NSD@3px=0.5188
+bladders_204.png: NSD@1px=0.2655 NSD@2px=0.4726 NSD@3px=0.6460
+bladders_205.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_206.png: NSD@1px=0.2531 NSD@2px=0.4662 NSD@3px=0.6438
+bladders_207.png: NSD@1px=0.0622 NSD@2px=0.1480 NSD@3px=0.2952
+bladders_208.png: NSD@1px=0.1845 NSD@2px=0.3365 NSD@3px=0.4867
+bladders_209.png: NSD@1px=0.1611 NSD@2px=0.3080 NSD@3px=0.4879
+bladders_210.png: NSD@1px=0.0691 NSD@2px=0.1536 NSD@3px=0.2523
+bladders_211.png: NSD@1px=0.1343 NSD@2px=0.2700 NSD@3px=0.4128
+bladders_212.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_213.png: NSD@1px=0.1522 NSD@2px=0.2864 NSD@3px=0.4060
+bladders_214.png: NSD@1px=0.1574 NSD@2px=0.3048 NSD@3px=0.4386
+bladders_215.png: NSD@1px=0.1333 NSD@2px=0.2497 NSD@3px=0.3734
+bladders_216.png: NSD@1px=0.1252 NSD@2px=0.2442 NSD@3px=0.3664
+bladders_217.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_218.png: NSD@1px=0.1765 NSD@2px=0.3289 NSD@3px=0.4665
+bladders_219.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_220.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_221.png: NSD@1px=0.2294 NSD@2px=0.4396 NSD@3px=0.6439
+bladders_222.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_223.png: NSD@1px=0.2300 NSD@2px=0.4122 NSD@3px=0.6032
+bladders_224.png: NSD@1px=0.1242 NSD@2px=0.2433 NSD@3px=0.3513
+bladders_225.png: NSD@1px=0.2279 NSD@2px=0.4269 NSD@3px=0.6138
+bladders_226.png: NSD@1px=0.1141 NSD@2px=0.2443 NSD@3px=0.4260
+bladders_227.png: NSD@1px=0.1861 NSD@2px=0.3671 NSD@3px=0.5343
+bladders_228.png: NSD@1px=0.2556 NSD@2px=0.4795 NSD@3px=0.6678
+bladders_229.png: NSD@1px=0.1458 NSD@2px=0.2733 NSD@3px=0.3862
+bladders_230.png: NSD@1px=0.1583 NSD@2px=0.3106 NSD@3px=0.4617
+bladders_231.png: NSD@1px=0.1953 NSD@2px=0.3573 NSD@3px=0.5162
+bladders_232.png: NSD@1px=0.2015 NSD@2px=0.3854 NSD@3px=0.5571
+bladders_233.png: NSD@1px=0.1703 NSD@2px=0.3169 NSD@3px=0.4565
+bladders_234.png: NSD@1px=0.1440 NSD@2px=0.2852 NSD@3px=0.4673
+bladders_235.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_236.png: NSD@1px=0.2838 NSD@2px=0.4947 NSD@3px=0.6363
+bladders_237.png: NSD@1px=0.1654 NSD@2px=0.2994 NSD@3px=0.4195
+bladders_238.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_239.png: NSD@1px=0.2061 NSD@2px=0.3867 NSD@3px=0.5779
+bladders_240.png: NSD@1px=0.1641 NSD@2px=0.3195 NSD@3px=0.4844
+bladders_241.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_242.png: NSD@1px=0.2073 NSD@2px=0.3967 NSD@3px=0.5684
+bladders_243.png: NSD@1px=0.1812 NSD@2px=0.3403 NSD@3px=0.4982
+bladders_244.png: NSD@1px=0.2265 NSD@2px=0.4261 NSD@3px=0.5993
+bladders_245.png: NSD@1px=0.2676 NSD@2px=0.5252 NSD@3px=0.7839
+bladders_246.png: NSD@1px=0.2544 NSD@2px=0.4849 NSD@3px=0.6908
+bladders_247.png: NSD@1px=0.2600 NSD@2px=0.4819 NSD@3px=0.6538
+bladders_248.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_249.png: NSD@1px=0.1656 NSD@2px=0.3135 NSD@3px=0.4747
+bladders_250.png: NSD@1px=0.1924 NSD@2px=0.3641 NSD@3px=0.5222
+bladders_251.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_252.png: NSD@1px=0.2998 NSD@2px=0.5467 NSD@3px=0.7536
+bladders_253.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_254.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_255.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_256.png: NSD@1px=0.1839 NSD@2px=0.3471 NSD@3px=0.4966
+bladders_257.png: NSD@1px=0.1695 NSD@2px=0.3358 NSD@3px=0.5064
+bladders_258.png: NSD@1px=0.0892 NSD@2px=0.1782 NSD@3px=0.2700
+bladders_259.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_260.png: NSD@1px=0.1418 NSD@2px=0.2893 NSD@3px=0.4413
+bladders_261.png: NSD@1px=0.2773 NSD@2px=0.4873 NSD@3px=0.6718
+bladders_262.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_263.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_264.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_265.png: NSD@1px=0.2878 NSD@2px=0.5266 NSD@3px=0.7319
+bladders_266.png: NSD@1px=0.2135 NSD@2px=0.4072 NSD@3px=0.6036
+bladders_267.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_268.png: NSD@1px=0.1588 NSD@2px=0.2981 NSD@3px=0.4290
+bladders_269.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_270.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_271.png: NSD@1px=0.0734 NSD@2px=0.1501 NSD@3px=0.2340
+bladders_272.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_273.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_274.png: NSD@1px=0.1446 NSD@2px=0.2645 NSD@3px=0.3860
+bladders_275.png: NSD@1px=0.1195 NSD@2px=0.2287 NSD@3px=0.3527
+bladders_276.png: NSD@1px=0.0788 NSD@2px=0.1548 NSD@3px=0.2341
+bladders_277.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_278.png: NSD@1px=0.1653 NSD@2px=0.3016 NSD@3px=0.4222
+bladders_279.png: NSD@1px=0.1421 NSD@2px=0.2785 NSD@3px=0.4147
+bladders_280.png: NSD@1px=0.1669 NSD@2px=0.3123 NSD@3px=0.4487
+bladders_281.png: NSD@1px=0.3378 NSD@2px=0.5909 NSD@3px=0.7954
+bladders_282.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_283.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_284.png: NSD@1px=0.2146 NSD@2px=0.4141 NSD@3px=0.5970
+bladders_285.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_286.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_287.png: NSD@1px=0.1590 NSD@2px=0.2998 NSD@3px=0.4380
+bladders_288.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_289.png: NSD@1px=0.1651 NSD@2px=0.2926 NSD@3px=0.4084
+bladders_290.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_291.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_292.png: NSD@1px=0.1698 NSD@2px=0.2987 NSD@3px=0.4174
+bladders_293.png: NSD@1px=0.0865 NSD@2px=0.1743 NSD@3px=0.2854
+bladders_294.png: NSD@1px=0.0374 NSD@2px=0.0716 NSD@3px=0.1045
+bladders_295.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_296.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_297.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_298.png: NSD@1px=0.1227 NSD@2px=0.2469 NSD@3px=0.3610
+bladders_299.png: NSD@1px=0.1254 NSD@2px=0.2461 NSD@3px=0.3641
+bladders_300.png: NSD@1px=0.2519 NSD@2px=0.4748 NSD@3px=0.6705
+bladders_301.png: NSD@1px=0.2569 NSD@2px=0.4907 NSD@3px=0.6988
+bladders_302.png: NSD@1px=0.2988 NSD@2px=0.5449 NSD@3px=0.7518
+bladders_303.png: NSD@1px=0.2493 NSD@2px=0.4879 NSD@3px=0.7153
+bladders_304.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_305.png: NSD@1px=0.1650 NSD@2px=0.3269 NSD@3px=0.4997
+bladders_306.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_307.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_308.png: NSD@1px=0.3183 NSD@2px=0.5919 NSD@3px=0.7863
+bladders_309.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_310.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_311.png: NSD@1px=0.1949 NSD@2px=0.3840 NSD@3px=0.5361
+bladders_312.png: NSD@1px=0.1538 NSD@2px=0.2931 NSD@3px=0.4315
+bladders_313.png: NSD@1px=0.1023 NSD@2px=0.1754 NSD@3px=0.2797
+bladders_314.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_315.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_316.png: NSD@1px=0.0182 NSD@2px=0.0380 NSD@3px=0.0740
+bladders_317.png: NSD@1px=0.1761 NSD@2px=0.3093 NSD@3px=0.4265
+bladders_318.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_319.png: NSD@1px=0.2664 NSD@2px=0.4796 NSD@3px=0.6597
+bladders_320.png: NSD@1px=0.1760 NSD@2px=0.3445 NSD@3px=0.5077
+bladders_321.png: NSD@1px=0.1910 NSD@2px=0.3831 NSD@3px=0.5857
+bladders_322.png: NSD@1px=0.1972 NSD@2px=0.3738 NSD@3px=0.5410
+bladders_323.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_324.png: NSD@1px=0.1822 NSD@2px=0.3408 NSD@3px=0.4707
+bladders_325.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_326.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_327.png: NSD@1px=0.1498 NSD@2px=0.3058 NSD@3px=0.4687
+bladders_328.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_329.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_330.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_331.png: NSD@1px=0.1948 NSD@2px=0.3884 NSD@3px=0.6398
+bladders_332.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_333.png: NSD@1px=0.1541 NSD@2px=0.2950 NSD@3px=0.4230
+bladders_334.png: NSD@1px=0.2677 NSD@2px=0.4774 NSD@3px=0.6631
+bladders_335.png: NSD@1px=0.1650 NSD@2px=0.3153 NSD@3px=0.4611
+bladders_336.png: NSD@1px=0.2821 NSD@2px=0.5146 NSD@3px=0.6971
+bladders_337.png: NSD@1px=0.1949 NSD@2px=0.3456 NSD@3px=0.4777
+bladders_338.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_339.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_340.png: NSD@1px=0.2752 NSD@2px=0.4964 NSD@3px=0.6716
+bladders_341.png: NSD@1px=0.2805 NSD@2px=0.5218 NSD@3px=0.7122
+bladders_342.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_343.png: NSD@1px=0.1170 NSD@2px=0.2688 NSD@3px=0.4513
+bladders_344.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_345.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_346.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_347.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_348.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_349.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_350.png: NSD@1px=0.1176 NSD@2px=0.2509 NSD@3px=0.4081
+bladders_351.png: NSD@1px=0.1872 NSD@2px=0.3656 NSD@3px=0.5389
+bladders_352.png: NSD@1px=0.0978 NSD@2px=0.1832 NSD@3px=0.2543
+bladders_353.png: NSD@1px=0.1830 NSD@2px=0.3483 NSD@3px=0.5048
+bladders_354.png: NSD@1px=0.2825 NSD@2px=0.5094 NSD@3px=0.7182
+bladders_355.png: NSD@1px=0.2469 NSD@2px=0.4738 NSD@3px=0.6921
+bladders_356.png: NSD@1px=0.4425 NSD@2px=0.7029 NSD@3px=0.8393
+bladders_357.png: NSD@1px=0.2061 NSD@2px=0.4174 NSD@3px=0.6280
+bladders_358.png: NSD@1px=0.2221 NSD@2px=0.4245 NSD@3px=0.6444
+bladders_359.png: NSD@1px=0.2155 NSD@2px=0.4198 NSD@3px=0.6190
+bladders_360.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_361.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_362.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_363.png: NSD@1px=0.2688 NSD@2px=0.5164 NSD@3px=0.7438
+bladders_364.png: NSD@1px=0.1572 NSD@2px=0.3122 NSD@3px=0.4651
+bladders_365.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_366.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_367.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_368.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_369.png: NSD@1px=0.1646 NSD@2px=0.3194 NSD@3px=0.4624
+bladders_370.png: NSD@1px=0.1362 NSD@2px=0.2579 NSD@3px=0.4165
+bladders_371.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_372.png: NSD@1px=0.2561 NSD@2px=0.4823 NSD@3px=0.6767
+bladders_373.png: NSD@1px=0.2669 NSD@2px=0.5006 NSD@3px=0.6921
+bladders_374.png: NSD@1px=0.1881 NSD@2px=0.3524 NSD@3px=0.5140
+bladders_375.png: NSD@1px=0.2111 NSD@2px=0.4031 NSD@3px=0.5817
+bladders_376.png: NSD@1px=0.0799 NSD@2px=0.1730 NSD@3px=0.3483
+bladders_377.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_378.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_379.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_380.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_381.png: NSD@1px=0.1026 NSD@2px=0.2013 NSD@3px=0.2825
+bladders_382.png: NSD@1px=0.0368 NSD@2px=0.0812 NSD@3px=0.1762
+bladders_383.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_384.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_385.png: NSD@1px=0.0585 NSD@2px=0.0977 NSD@3px=0.1178
+bladders_386.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_387.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_388.png: NSD@1px=0.2252 NSD@2px=0.4084 NSD@3px=0.5638
+bladders_389.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_390.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_391.png: NSD@1px=0.2115 NSD@2px=0.4117 NSD@3px=0.5896
+bladders_392.png: NSD@1px=0.2546 NSD@2px=0.4691 NSD@3px=0.6550
+bladders_393.png: NSD@1px=0.1652 NSD@2px=0.3066 NSD@3px=0.4397
+bladders_394.png: NSD@1px=0.1686 NSD@2px=0.3398 NSD@3px=0.5198
+bladders_395.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_396.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_397.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_398.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_399.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_400.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_401.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_402.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_403.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_404.png: NSD@1px=0.1327 NSD@2px=0.2699 NSD@3px=0.4086
+bladders_405.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_406.png: NSD@1px=0.1272 NSD@2px=0.2532 NSD@3px=0.4047
+bladders_407.png: NSD@1px=0.2178 NSD@2px=0.4035 NSD@3px=0.5563
+bladders_408.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_409.png: NSD@1px=0.1827 NSD@2px=0.3463 NSD@3px=0.5012
+bladders_410.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_411.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_412.png: NSD@1px=0.2079 NSD@2px=0.3966 NSD@3px=0.5780
+bladders_413.png: NSD@1px=0.2270 NSD@2px=0.4112 NSD@3px=0.5398
+bladders_414.png: NSD@1px=0.2134 NSD@2px=0.4106 NSD@3px=0.6121
+bladders_415.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_416.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_417.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_418.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_419.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_420.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_421.png: NSD@1px=0.2030 NSD@2px=0.3896 NSD@3px=0.5629
+bladders_422.png: NSD@1px=0.2641 NSD@2px=0.4727 NSD@3px=0.6490
+bladders_423.png: NSD@1px=0.2124 NSD@2px=0.3981 NSD@3px=0.5850
+bladders_424.png: NSD@1px=0.1247 NSD@2px=0.2474 NSD@3px=0.3646
+bladders_425.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_426.png: NSD@1px=0.2572 NSD@2px=0.4729 NSD@3px=0.6275
+bladders_427.png: NSD@1px=0.1425 NSD@2px=0.2868 NSD@3px=0.4040
+bladders_428.png: NSD@1px=0.2295 NSD@2px=0.4318 NSD@3px=0.6188
+bladders_429.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_430.png: NSD@1px=0.2055 NSD@2px=0.4062 NSD@3px=0.6343
+bladders_431.png: NSD@1px=0.1951 NSD@2px=0.3783 NSD@3px=0.5582
+bladders_432.png: NSD@1px=0.1782 NSD@2px=0.3463 NSD@3px=0.4972
+bladders_433.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_434.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_435.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_436.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_437.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_438.png: NSD@1px=0.1599 NSD@2px=0.3402 NSD@3px=0.5443
+bladders_439.png: NSD@1px=0.0945 NSD@2px=0.2251 NSD@3px=0.3853
+bladders_440.png: NSD@1px=0.2459 NSD@2px=0.4716 NSD@3px=0.7032
+bladders_441.png: NSD@1px=0.2120 NSD@2px=0.4075 NSD@3px=0.5833
+bladders_442.png: NSD@1px=0.2155 NSD@2px=0.3798 NSD@3px=0.5199
+bladders_443.png: NSD@1px=0.1916 NSD@2px=0.3501 NSD@3px=0.4868
+bladders_444.png: NSD@1px=0.0877 NSD@2px=0.1733 NSD@3px=0.2714
+bladders_445.png: NSD@1px=0.0978 NSD@2px=0.1943 NSD@3px=0.3088
+bladders_446.png: NSD@1px=0.1562 NSD@2px=0.2922 NSD@3px=0.4133
+bladders_447.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_448.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_449.png: NSD@1px=0.2397 NSD@2px=0.4534 NSD@3px=0.6698
+bladders_450.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_451.png: NSD@1px=0.1631 NSD@2px=0.3182 NSD@3px=0.4762
+bladders_452.png: NSD@1px=0.1758 NSD@2px=0.3396 NSD@3px=0.5171
+bladders_453.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_454.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_455.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_456.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_457.png: NSD@1px=0.1396 NSD@2px=0.3139 NSD@3px=0.5450
+bladders_458.png: NSD@1px=0.1515 NSD@2px=0.2899 NSD@3px=0.4332
+bladders_459.png: NSD@1px=0.2021 NSD@2px=0.3758 NSD@3px=0.5686
+bladders_460.png: NSD@1px=0.2066 NSD@2px=0.3966 NSD@3px=0.5805
+bladders_461.png: NSD@1px=0.1248 NSD@2px=0.2458 NSD@3px=0.3723
+bladders_462.png: NSD@1px=0.1094 NSD@2px=0.2357 NSD@3px=0.4219
+bladders_463.png: NSD@1px=0.1332 NSD@2px=0.2452 NSD@3px=0.3524
+bladders_464.png: NSD@1px=0.1358 NSD@2px=0.2586 NSD@3px=0.3877
+bladders_465.png: NSD@1px=0.1819 NSD@2px=0.3639 NSD@3px=0.5400
+bladders_466.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_467.png: NSD@1px=0.2534 NSD@2px=0.4462 NSD@3px=0.6089
+bladders_468.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_469.png: NSD@1px=0.1183 NSD@2px=0.2391 NSD@3px=0.4343
+bladders_470.png: NSD@1px=0.2590 NSD@2px=0.4755 NSD@3px=0.6477
+bladders_471.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_472.png: NSD@1px=0.2846 NSD@2px=0.5163 NSD@3px=0.7107
+bladders_473.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_474.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_475.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_476.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_477.png: NSD@1px=0.2366 NSD@2px=0.4564 NSD@3px=0.6586
+bladders_478.png: NSD@1px=0.2632 NSD@2px=0.4588 NSD@3px=0.6056
+bladders_479.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_480.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_481.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_482.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_483.png: NSD@1px=0.1442 NSD@2px=0.2629 NSD@3px=0.3626
+bladders_484.png: NSD@1px=0.1513 NSD@2px=0.2879 NSD@3px=0.4361
+bladders_485.png: NSD@1px=0.1606 NSD@2px=0.3187 NSD@3px=0.5028
+bladders_486.png: NSD@1px=0.1045 NSD@2px=0.2319 NSD@3px=0.3944
+bladders_487.png: NSD@1px=0.0977 NSD@2px=0.1653 NSD@3px=0.2408
+bladders_488.png: NSD@1px=0.2690 NSD@2px=0.5127 NSD@3px=0.7165
+bladders_489.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_490.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_491.png: NSD@1px=0.2582 NSD@2px=0.4661 NSD@3px=0.6359
+bladders_492.png: NSD@1px=0.1086 NSD@2px=0.1998 NSD@3px=0.2977
+bladders_493.png: NSD@1px=0.1710 NSD@2px=0.3171 NSD@3px=0.4572
+bladders_494.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_495.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_496.png: NSD@1px=0.2046 NSD@2px=0.3817 NSD@3px=0.5476
+bladders_497.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_498.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_499.png: NSD@1px=0.1500 NSD@2px=0.2633 NSD@3px=0.3548
+bladders_500.png: NSD@1px=1.0000 NSD@2px=1.0000 NSD@3px=1.0000 (empty masks)
+bladders_501.png: NSD@1px=0.1239 NSD@2px=0.2601 NSD@3px=0.4141
+bladders_502.png: NSD@1px=0.1215 NSD@2px=0.2331 NSD@3px=0.3540
+bladders_503.png: NSD@1px=0.1711 NSD@2px=0.3321 NSD@3px=0.4825
+bladders_504.png: NSD@1px=0.1552 NSD@2px=0.2975 NSD@3px=0.4427
+bladders_505.png: NSD@1px=0.1732 NSD@2px=0.3336 NSD@3px=0.4786
+bladders_506.png: NSD@1px=0.1856 NSD@2px=0.3508 NSD@3px=0.5019
+bladders_507.png: NSD@1px=0.1904 NSD@2px=0.3551 NSD@3px=0.5172
+bladders_508.png: NSD@1px=0.2808 NSD@2px=0.5071 NSD@3px=0.6917
+bladders_509.png: NSD@1px=0.1831 NSD@2px=0.3812 NSD@3px=0.5543
+bladders_510.png: NSD@1px=0.2234 NSD@2px=0.4446 NSD@3px=0.6199
+bladders_511.png: NSD@1px=0.1859 NSD@2px=0.3332 NSD@3px=0.4697
+bladders_512.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+bladders_513.png: NSD@1px=0.0000 NSD@2px=0.0000 NSD@3px=0.0000
+
+Summary (NSD@1px):
+Total comparisons: 513
+Empty-empty comparisons: 161
+Mean NSD: 0.4183, Std: 0.4015
+Min NSD: 0.0000, Max NSD: 1.0000
+
+Summary (NSD@2px):
+Total comparisons: 513
+Empty-empty comparisons: 161
+Mean NSD: 0.5116, Std: 0.3613
+Min NSD: 0.0000, Max NSD: 1.0000
+
+Summary (NSD@3px):
+Total comparisons: 513
+Empty-empty comparisons: 161
+Mean NSD: 0.6007, Std: 0.3382
+Min NSD: 0.0000, Max NSD: 1.0000

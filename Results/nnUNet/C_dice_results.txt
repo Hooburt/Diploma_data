@@ -1,0 +1,13 @@
+gitmembranes_1.png: Dice = 0.7969
+gitmembranes_2.png: Dice = 0.8215
+gitmembranes_3.png: Dice = 0.8264
+gitmembranes_4.png: Dice = 0.8252
+gitmembranes_5.png: Dice = 0.8288
+
+Summary:
+Total comparisons: 5
+Empty-empty comparisons: 0
+Mean Dice: 0.8198
+Std Dev:   0.0117
+Min Dice:  0.7969 (gitmembranes_1.png)
+Max Dice:  0.8288 (gitmembranes_5.png)

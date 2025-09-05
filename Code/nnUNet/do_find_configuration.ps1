@@ -1,0 +1,1 @@
+Start-Process -FilePath PowerShell -ArgumentList "-NoExit", "-Command", "& {conda activate nn_UNet; `$env:CUDA_DEVICE_ORDER='PCI_BUS_ID'; `$env:CUDA_VISIBLE_DEVICES=1; nnUNetv2_find_best_configuration 400 -c 2d -p nnUNetResEncUNetMPlans}"
